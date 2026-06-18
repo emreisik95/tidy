@@ -30,7 +30,7 @@
     "@remix-run/fs-routes": "^2.16.1",
     "@remix-run/node": "^2.16.1",
     "@remix-run/react": "^2.16.1",
-    "@remix-run/serve": "^2.16.1",
+    "@remix-run/serve": "^2.17.5",
     "@shopify/app": "^3.58.2",
     "@shopify/app-bridge-react": "^4.1.6",
     "@shopify/cli": "^3.92.1",
@@ -40,7 +40,7 @@
     "@shopify/shopify-app-session-storage-prisma": "^8.0.0",
     "bullmq": "^5.71.1",
     "ioredis": "^5.10.1",
-    "isbot": "^5.1.0",
+    "isbot": "^5.1.40",
     "openai": "^6.33.0",
     "prisma": "^6.2.1",
     "react": "^18.2.0",
@@ -56,13 +56,13 @@
     "@types/node": "^22.2.0",
     "@types/react": "^18.2.31",
     "@types/react-dom": "^18.2.14",
-    "@vitest/coverage-v8": "^4.1.1",
+    "@vitest/coverage-v8": "^4.1.8",
     "eslint": "^8.42.0",
     "eslint-config-prettier": "^10.0.1",
-    "prettier": "^3.2.4",
+    "prettier": "^3.8.3",
     "typescript": "^5.2.2",
     "vite": "^6.2.2",
-    "vitest": "^4.1.1"
+    "vitest": "^4.1.8"
   },
   "workspaces": {
     "packages": [
